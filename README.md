@@ -1,39 +1,31 @@
-# tinymce-lms-demo
+# TinyMCE Learning Management System Course Creation Page Demo
 
-This template should help get you started developing with Vue 3 in Vite.
+![LMS Course Creation Demo](./LMS-Course-Creation-Demo.png)
 
-## Recommended IDE Setup
+This is a basic Learning Management System (LMS) course creation page with a textarea that's ready to replace with TinyMCE. It's made for a TinyMCE tutorial on adding the mighty rich text editor to a Vue LMS.
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Get started
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+First, install dependencies.
 
 ```sh
 npm install
 ```
 
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
+Next, compile and minify the project, and type-check everything.
 
 ```sh
 npm run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+Don't forget to lint with [ESLint](https://eslint.org/)
 
 ```sh
 npm run lint
+```
+
+Lastly, compile and hot-reload for the Dev environment
+
+```sh
+npm run dev
 ```
